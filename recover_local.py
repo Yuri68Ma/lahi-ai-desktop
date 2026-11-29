@@ -4,7 +4,7 @@ import argparse, hashlib, json, os, shutil, tempfile
 from pathlib import Path
 from datetime import datetime, timezone
 
-FILES=("README.md","survival.html","survival-workshop.html","lahi-power.html","knowledge-guide.html","knowledge-search.js","local_knowledge.py","lahi-community.html","recovery.html","recover_local.py")
+FILES=("README.md","survival.html","survival-workshop.html","lahi-power.html","knowledge-guide.html","knowledge-search.js","local_knowledge.py","lahi-community.html","recovery.html","recover_local.py","start-recovery.ps1")
 def digest(p):
     with p.open("rb") as f:
         h=hashlib.sha256()
